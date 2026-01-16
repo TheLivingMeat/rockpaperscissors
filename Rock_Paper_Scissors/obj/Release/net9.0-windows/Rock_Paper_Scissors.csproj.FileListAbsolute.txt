@@ -1,0 +1,14 @@
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\bin\Release\net9.0-windows\Rock_Paper_Scissors.exe
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\bin\Release\net9.0-windows\Rock_Paper_Scissors.deps.json
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\bin\Release\net9.0-windows\Rock_Paper_Scissors.runtimeconfig.json
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\bin\Release\net9.0-windows\Rock_Paper_Scissors.dll
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\bin\Release\net9.0-windows\Rock_Paper_Scissors.pdb
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.AssemblyInfoInputs.cache
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.AssemblyInfo.cs
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.csproj.CoreCompileInputs.cache
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.dll
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\refint\Rock_Paper_Scissors.dll
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.pdb
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\Rock_Paper_Scissors.genruntimeconfig.cache
+C:\Users\pml-j\Desktop\code\Rock_Paper_Scissors\Rock_Paper_Scissors\obj\Release\net9.0-windows\ref\Rock_Paper_Scissors.dll
